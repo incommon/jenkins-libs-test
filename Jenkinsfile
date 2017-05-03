@@ -21,7 +21,7 @@ pipeline {
         stage('Test lib'){
             steps {
                 caution('first-pass')
-                echo readCommonBash('maintainer')
+                echo maintainer()
                 echo readCommonBash('imagename')
             }
         }
