@@ -23,6 +23,7 @@ pipeline {
                 caution('first-pass')
                 echo "${maintainer()} is cool"
                 echo readCommonBash('imagename')
+                buildDocker(env)
             }
         }
     }
