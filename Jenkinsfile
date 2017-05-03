@@ -1,5 +1,5 @@
-@Library('jenkins-libs')
 pipeline {
+    @Library('jenkins-libs')
     agent any 
 
     stages {
