@@ -20,7 +20,7 @@ pipeline {
         }
         stage('Test lib'){
             steps {
-                i2.caution('first-pass')
+                caution('first-pass')
             }
         }
     }
