@@ -24,6 +24,7 @@ pipeline {
                 echo "${maintainer()} is cool"
                 echo readCommonBash('imagename')
                 buildDocker(env)
+                echo buildDocker(env).envDebug()
             }
         }
     }
