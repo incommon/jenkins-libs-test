@@ -1,5 +1,5 @@
 registry="docker.io"
-maintainerio="bigfleet"
+maintainer="bigfleet"
 basename="shibboleth_idp"
 imagename="shibboleth_idp"
 version="3.3.0"
