@@ -1,4 +1,4 @@
-
+@Library('jenkins-libs')
 pipeline {
     agent any 
 
