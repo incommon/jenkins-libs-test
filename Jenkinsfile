@@ -19,7 +19,7 @@ pipeline {
                 echo 'make publish'
             }
         }
-        state('Test lib'){
+        stage('Test lib'){
             steps {
               caution('first-pass')
             }
