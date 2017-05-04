@@ -20,10 +20,12 @@ pipeline {
         }
         stage('Test lib'){
             steps {
-                def build = buildDocker(env)
-                echo build.envDebug()
-                echo build.config.toString()
-                echo build.buildArgs()
+                script {
+                  def build = buildDocker(env)
+                  echo build.envDebug()
+                  echo build.config.toString()
+                  echo build.buildArgs()
+                }
             }
         }
     }
