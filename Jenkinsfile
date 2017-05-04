@@ -24,7 +24,7 @@ pipeline {
                   def build = buildDocker(env)
                   echo build.envDebug()
                   echo build.config.toString()
-                  echo build.buildArgs()
+                  echo build.buildArgs().toString()
                 }
             }
         }
