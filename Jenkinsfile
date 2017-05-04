@@ -22,6 +22,7 @@ pipeline {
             steps {
                 buildDocker(env)
                 echo buildDocker(env).envDebug()
+                echo buildDocker(env).config.toString()
                 echo buildDocker(env).buildArgs()
             }
         }
