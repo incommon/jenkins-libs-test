@@ -23,7 +23,6 @@ pipeline {
                 script {
                   def build = buildDocker(env)
                   echo build.envDebug()
-                  echo build.config.toString()
 
                 }
             }
