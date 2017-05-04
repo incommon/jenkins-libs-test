@@ -24,6 +24,9 @@ pipeline {
                   def build = buildDocker(env)
                   echo build.envDebug()
                   echo build.config.toString()
+                  def cfgCopy = build.config.clone
+                  echo cfgCopy.remove("maintainer").toString()
+                  echo cfgCopy.toString()
                   echo build.buildArgs()
                 }
             }
